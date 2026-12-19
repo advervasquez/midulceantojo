@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dulce Antojo Mey | Pastelería y repostería artesanal</title>
+  <meta name="description" content="Pasteles, cupcakes, galletas y postres hechos a mano para tus celebraciones y tus antojos. Pide por WhatsApp en Dulce Antojo Mey.">
+  <meta name="theme-color" content="#f7c9d4">
+  <meta property="og:title" content="Dulce Antojo Mey">
+  <meta property="og:description" content="Hecho a mano, pensado para celebrar.">
+  <meta property="og:type" content="website">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#inicio" class="logo">Dulce Antojo <span>Mey</span></a>
+      <nav class="nav" id="nav" aria-label="Principal">
+        <a href="#nosotros">Nosotros</a>
+        <a href="#productos">Productos</a>
+        <a href="#ubicacion">Ubicación</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <a class="btn btn--small" data-wa href="#" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+      <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- PORTADA -->
+    <section class="hero" id="inicio">
+      <div class="blob blob--a"></div>
+      <div class="blob blob--b"></div>
+      <div class="container hero__inner">
+        <p class="eyebrow reveal">Pastelería y repostería artesanal</p>
+        <h1 class="reveal">Hecho a mano,<br><em>pensado para celebrar.</em></h1>
+        <p class="hero__text reveal">Pasteles, cupcakes, galletas y postres que convierten cualquier día en una ocasión especial. Cada pedido se prepara con ingredientes frescos y mucho cariño.</p>
+        <div class="hero__cta reveal">
+          <a class="btn" data-wa href="#" target="_blank" rel="noopener">Hacer un pedido</a>
+          <a class="btn btn--ghost" href="#productos">Ver productos</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- NOSOTROS -->
+    <section class="section" id="nosotros">
+      <div class="container about">
+        <div class="about__img reveal">
+          <img src="img/nosotros.svg" alt="Preparación de postres en Dulce Antojo Mey" loading="lazy">
+        </div>
+        <div class="about__text">
+          <p class="eyebrow reveal">Nosotros</p>
+          <h2 class="reveal">Recetas con cariño, sabor de casa.</h2>
+          <p class="reveal">En Dulce Antojo Mey horneamos cada pieza como si fuera para nuestra propia mesa. Usamos ingredientes de calidad, recetas que han pasado de mano en mano y un toque de diseño para que se vean tan bien como saben.</p>
+          <p class="reveal">Desde un cupcake para el antojo del día hasta el pastel de tu fiesta familiar, te acompañamos a elegir sabor, tamaño y decoración.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUCTOS -->
+    <section class="section section--tint" id="productos">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow reveal">Lo que hacemos</p>
+          <h2 class="reveal">Nuestros favoritos</h2>
+        </div>
+        <div class="grid">
+          <article class="card reveal">
+            <div class="card__img"><img src="img/pasteles.svg" alt="Pasteles" loading="lazy"></div>
+            <h3>Pasteles</h3>
+            <p>Para cumpleaños, bodas y reuniones. Elige sabor, relleno y decoración.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card__img"><img src="img/cupcakes.svg" alt="Cupcakes" loading="lazy"></div>
+            <h3>Cupcakes</h3>
+            <p>Suaves, con betún cremoso y decorados a tu gusto. Ideales para mesas de postres.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card__img"><img src="img/galletas.svg" alt="Galletas" loading="lazy"></div>
+            <h3>Galletas</h3>
+            <p>Crujientes por fuera, suaves por dentro. También decoradas para regalo o evento.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card__img"><img src="img/postres.svg" alt="Postres" loading="lazy"></div>
+            <h3>Postres</h3>
+            <p>Gelatinas, tartas, brownies y antojos por encargo para cualquier ocasión.</p>
+          </article>
+        </div>
+        <p class="note reveal">¿Tienes una idea distinta? Cuéntanosla por WhatsApp y la hacemos realidad.</p>
+      </div>
+    </section>
+
+    <!-- UBICACION -->
+    <section class="section" id="ubicacion">
+      <div class="container location">
+        <div class="location__info">
+          <p class="eyebrow reveal">Ubicación</p>
+          <h2 class="reveal">Ven a visitarnos</h2>
+          <ul class="info reveal">
+            <li>
+              <strong>Dirección</strong>
+              <span id="direccion">Pastelería Mey, Yucatán, México</span>
+            </li>
+            <li>
+              <strong>Horario</strong>
+              <span id="horario">Lunes a sábado, 9:00 a 19:00<br>Domingo, 9:00 a 14:00</span>
+            </li>
+          </ul>
+          <a class="btn btn--ghost reveal" id="mapsLink" href="#" target="_blank" rel="noopener">Abrir en Google Maps</a>
+        </div>
+        <div class="location__map reveal">
+          <iframe id="mapa" title="Mapa de Dulce Antojo Mey" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="section section--tint" id="contacto">
+      <div class="container contact">
+        <p class="eyebrow reveal">Contacto</p>
+        <h2 class="reveal">Escríbenos y cotizamos tu pedido</h2>
+        <p class="contact__text reveal">Respondemos por WhatsApp. Cuéntanos la fecha, el número de personas y el sabor que se te antoja.</p>
+        <a class="btn btn--big reveal" data-wa href="#" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+
+        <ul class="social reveal" aria-label="Redes sociales">
+          <li><a data-social="instagram" href="#" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a data-social="facebook" href="#" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a data-social="tiktok" href="#" target="_blank" rel="noopener">TikTok</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span class="logo logo--footer">Dulce Antojo <span>Mey</span></span>
+      <small>© <span id="year"></span> Dulce Antojo Mey. Todos los derechos reservados.</small>
+    </div>
+  </footer>
+
+  <a class="wa-float" data-wa href="#" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+    <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20l1.200-4.200A8.500 8.500 0 1 1 20 11.500z"/><path d="M9 8.500c0 3.500 3 6.500 6.500 6.500l1-1.500-2-1-1 .8c-1-.4-1.800-1.200-2.200-2.200l.8-1-1-2z" fill="currentColor" stroke="none"/></svg>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
